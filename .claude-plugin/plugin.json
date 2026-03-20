@@ -1,0 +1,13 @@
+{
+  "name": "deterministic-not",
+  "version": "1.0.0",
+  "description": "Classify any task's sub-components as Deterministic, AI-allowed, or Hybrid using a structured scoring framework. Generates a durable analysis report.",
+  "author": {
+    "name": "Eddy SALIN",
+    "email": "esal33@gmail.com",
+    "url": "https://github.com/nilasydde"
+  },
+  "repository": "https://github.com/nilasydde/deterministic-not",
+  "license": "MIT",
+  "keywords": ["architecture", "ai-governance", "deterministic", "classification", "system-design"]
+}
